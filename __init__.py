@@ -1,0 +1,6 @@
+"""
+ComfyUI_C0SM0S_Nodes - 个人/团队自研节点包
+"""
+from .nodes import NODE_CLASS_MAPPINGS, NODE_DISPLAY_NAME_MAPPINGS
+
+__all__ = ['NODE_CLASS_MAPPINGS', 'NODE_DISPLAY_NAME_MAPPINGS']
